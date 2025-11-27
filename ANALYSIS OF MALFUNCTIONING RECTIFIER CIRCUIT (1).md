@@ -5,11 +5,11 @@
 
 
 ## ATTACH THE CORRECT CIRCUIT
-![WhatsApp Image 2025-11-23 at 16 51 30_270b86b3](https://github.com/user-attachments/assets/fa304fbb-159c-4f5f-85a2-ab999e976cef)
+![WhatsApp Image 2025-11-27 at 14 59 14_92a7e97c](https://github.com/user-attachments/assets/c1bdfca0-3142-4132-b4a1-552216819e13)
 
 
 ## GRAPHS
-![WhatsApp Image 2025-11-23 at 16 52 17_9fb32e61](https://github.com/user-attachments/assets/b2715d65-5d2d-41e6-b873-e642ac49e74e)
+![WhatsApp Image 2025-11-27 at 14 59 24_82cb2793](https://github.com/user-attachments/assets/a31ac211-2092-46f2-95e0-f6097472e8ef)
 
 
 
